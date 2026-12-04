@@ -70,7 +70,7 @@
     }
     chk.done();
 
-    // 모든 정박 칸이 한 바다로 이어졌는지: 첫 항구에서 바다를 따라 퍼져 본다(대각 포함, 길 찾기와 같은 걸음).
+    // 모든 정박 칸이 한 바다로 이어졌는지: 첫 항구에서 바다를 따라 퍼져 본다(대각 포함, 길 찾기와 같은 이동 규칙).
     const list = [...ports.values()];
     if (list.length) {
       const seen = new Uint8Array(m.cols * m.rows), q = [list[0].anchor[1] * m.cols + list[0].anchor[0]]; seen[q[0]] = 1;

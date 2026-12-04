@@ -65,7 +65,7 @@ __SERIES_NAV__
   </section>
 
   <section id="tab-rules" class="tab-panel document" hidden>
-    <div class="doc-heading"><div class="eyebrow">HOW TO PLAY</div><h2>하루에 한 걸음, 싸게 사서 멀리 가서 판다.</h2><p class="input-note">머리글 오른쪽에 붙은 네 아이콘(키보드·마우스·게임패드·전체 화면 FULL)은 입력 표식이다. 이 실험실은 <b>키보드 · 마우스(손가락) · 전체 화면이 켜져 있다</b>. 조작 창의 버튼은 마우스나 손가락으로 누르거나 버튼에 적힌 숫자 키로 누른다. 교역소와 짐칸에서는 버튼에 적힌 글자 키로 누른다. 바다에서는 방향키로 키를 잡는다. 아이콘에 마우스를 올리거나 손을 대면 풍선 도움말이 뜬다.</p>
+    <div class="doc-heading"><div class="eyebrow">HOW TO PLAY</div><h2>하루에 한 단계, 싸게 사서 멀리 가서 판다.</h2><p class="input-note">머리글 오른쪽에 붙은 네 아이콘(키보드·마우스·게임패드·전체 화면 FULL)은 입력 표식이다. 이 실험실은 <b>키보드 · 마우스(손가락) · 전체 화면이 켜져 있다</b>. 조작 창의 버튼은 마우스나 손가락으로 누르거나 버튼에 적힌 숫자 키로 누른다. 교역소와 짐칸에서는 버튼에 적힌 글자 키로 누른다. 바다에서는 방향키로 키를 잡는다. 아이콘에 마우스를 올리거나 손을 대면 풍선 도움말이 뜬다.</p>
 <p class="input-note"><b>전체 화면</b>: 지도 아래 <b>전체 화면</b> 버튼을 누르면 정보 띠 · 지도 · 조작 창이 화면에 꽉 찬다. 동현랭 편집기는 따라오지 않으니 출전은 미리 해 둔다. 닫을 때는 오른쪽 위 <b>✕ 전체 화면 닫기</b>를 누른다(Esc도 된다). 요소 전체 화면을 못 쓰는 기기(iPhone)에서는 창을 가득 채우는 방식으로 연다.</p>
 <p class="input-note"><b>소리</b>: 머리글의 스피커 버튼이나 <b>M</b> 키로 효과음을 켜고 끈다. 고른 값은 이 브라우저가 기억한다.</p>
 </div>
@@ -92,7 +92,7 @@ __SERIES_NAV__
 <article><h3><span class="math-num">3</span>여덟 방향 길 찾기</h3>
 <p>배는 대각선을 포함해 여덟 방향으로 한 칸씩 간다. 거리는 체비쇼프 거리이고, 모서리를 낀 두 칸이 모두 땅이면 그 대각선으로는 빠져나가지 못한다.</p>
 <div class="eq"><span class="eq-run"><math display="block"><mi>d</mi></math><math display="block"><mrow><mo form="infix">=</mo><mrow><mi>max</mi><mo>⁡</mo></mrow><mo form="prefix" stretchy="false">(</mo><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>c</mi><mo separator="true">,</mo><mtext> </mtext><mi>|</mi><mpadded lspace="0"><mi mathvariant="normal">Δ</mi></mpadded><mi>r</mi><mi>|</mi><mo form="postfix" stretchy="false">)</mo><mo separator="true">,</mo></mrow></math></span><span class="eq-run"><math display="block"><mrow><mi>κ</mi><mo form="prefix" stretchy="false">(</mo><mtext>가로·세로</mtext><mo form="postfix" stretchy="false">)</mo></mrow></math><math display="block"><mrow><mo form="infix">=</mo><mn>1</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>κ</mi><mo form="prefix" stretchy="false">(</mo><mtext>대각</mtext><mo form="postfix" stretchy="false">)</mo></mrow></math><math display="block"><mrow><mo form="infix">=</mo><mn>1</mn></mrow></math><math display="block"><mrow><mo form="infix">+</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>1024</mn></mfrac></mstyle></mrow></math></span></div>
-<p>체비쇼프 거리에서는 같은 걸음 수의 길이 아주 많다. 대각 걸음에 <math><mrow><mn>1</mn><mi>/</mi><mn>1024</mn></mrow></math>을 더하면 걸음 수는 그대로 가장 짧으면서 대각 걸음이 가장 적은 길이 골라져, 배가 덜 지그재그로 간다. 하루에 가는 칸 수는 함대에서 가장 느린 배의 속력이다.</p>
+<p>체비쇼프 거리에서는 같은 칸 수의 길이 아주 많다. 대각 이동에 <math><mrow><mn>1</mn><mi>/</mi><mn>1024</mn></mrow></math>을 더하면 칸 수는 그대로 가장 짧으면서 대각 이동이 가장 적은 길이 골라져, 배가 덜 지그재그로 간다. 하루에 가는 칸 수는 함대에서 가장 느린 배의 속력이다.</p>
 </article>
 <article><h3><span class="math-num">4</span>움직이는 시세</h3>
 <p>교역품마다 기준값 <math><msub><mi>p</mi><mn>0</mn></msub></math>와 지금 값 <math><mi>p</mi></math>가 있다. 한 단은 기준값의 3%이고, 한 번에 10개씩 사고판다. 아래는 기본 수수료 10%의 간략식이다. 정수 경계·협력항 할인·매수 수수료는 뒤의 ‘실제 거래 가격과 조언’에서 풀어 썼다.</p>
